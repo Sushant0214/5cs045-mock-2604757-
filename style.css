@@ -1,0 +1,25 @@
+* {
+  box-sizing: border-box;
+}
+h1{
+	display: flex;
+	justify-content: center;
+	 text-decoration-line: underline;
+}
+p{
+	display: flex;
+}
+.container {
+  display: flex;
+  padding: 10px;
+  background-color: lightgray;
+}
+.container div {
+  background-color: #f1f1f1;
+  border: 1px solid black;
+  padding: auto;
+  border-radius: 25px;
+  text-align: center;
+  background-color: white;
+}
+
